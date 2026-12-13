@@ -1,0 +1,45 @@
+# Satu requirements untuk seluruh project (pakai dari root: pip install -r requirements.txt).
+#
+# Beberapa versi dipin karena versi terbaru paket berikut memuat DLL yang diblokir oleh
+# Windows Application Control di laptop pengembangan ("DLL load failed ... blocked"):
+#   pandas 3.x, numcodecs >= 0.16.2, omfiles >= 1.1, google-crc32c >= 1.8
+# Di mesin tanpa kebijakan itu, pin ini tetap aman dipakai.
+
+# --- data umum
+pandas==2.2.3
+numpy>=1.26,<2.6
+pyarrow>=14
+requests>=2.31
+tqdm>=4.66
+
+# --- get-datasets: target UK PV (Hugging Face)
+huggingface_hub>=0.30
+
+# --- get-datasets: future-known GFS (dynamical.org, Zarr v3)
+xarray>=2024.6
+zarr>=3.0,<3.4
+numcodecs==0.16.1
+google-crc32c==1.7.1
+fsspec>=2024.6
+aiohttp>=3.9
+
+# --- get-datasets: past ECMWF IFS (Open-Meteo, file .om)
+omfiles==1.0.1
+
+# --- preprocessing, model, training, forecasting (PyTorch + CUDA)
+# PyTorch build CUDA diambil dari index PyTorch (lihat README bagian Instalasi):
+#   pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu130
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.14.1+cu130
+
+# --- visualisasi
+matplotlib>=3.9
+
+# --- model pembanding (kode resmi di third_party/, lihat README bagian Model pembanding)
+# einops + reformer-pytorch: di-import oleh layers/SelfAttention_Family.py (TimeXer, TimeMosaic)
+# pydantic: argumen model EntroPE; scikit-learn: data_provider EntroPE (versi >= 1.7 diblokir
+# Application Control di laptop pengembangan, 1.6.1 berjalan)
+einops==0.8.2
+reformer-pytorch==1.4.4
+pydantic>=2.10
+scikit-learn==1.6.1

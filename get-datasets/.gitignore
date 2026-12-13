@@ -1,0 +1,5 @@
+# dibuat otomatis oleh pipeline
+cache/
+logs/
+__pycache__/
+*.pyc

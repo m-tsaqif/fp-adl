@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+# data dan hasil (besar; dibuat ulang oleh pipeline)
+datasets/
+outputs/
+models/
+# kode resmi model pembanding (di-clone oleh `python main.py baselines-setup`)
+third_party/
+get-datasets/cache/
+get-datasets/logs/
