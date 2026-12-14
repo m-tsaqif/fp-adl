@@ -188,13 +188,13 @@ text{font-family:Arial,Helvetica,sans-serif}
 <rect x="1350" y="1213" width="490" height="36" rx="6" fill="#D9E2F3" stroke="#7C93C4" stroke-width="1.5"/>
 <text x="1595.0" y="1235.7" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#222"><tspan>Prepend Series Token [S] (series identity, static attributes)</tspan></text>
 <path d="M1480,1181 V1211" fill="none" stroke="#222" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
-<path d="M1350,1231 H945 V1162" fill="none" stroke="#222" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1350,1231 H945 V1170" fill="none" stroke="#222" stroke-width="1.6" stroke-linejoin="round"/>
 <text x="1160" y="1224" font-size="14" text-anchor="middle" font-weight="normal" fill="#222"><tspan class="m" font-style="italic" font-size="14.8">Z</tspan><tspan class="m" font-size="10.7" dy="3.36">0</tspan><tspan class="m" font-size="14.8" dy="-3.36"> ∈ ℝ</tspan><tspan class="m" font-style="italic" font-size="10.7" dy="-5.60">D</tspan><tspan class="m" font-size="10.7">×(</tspan><tspan class="m" font-style="italic" font-size="10.7">N</tspan><tspan class="m" font-size="10.7">+1)</tspan></text>
 <rect x="800" y="905" width="290" height="295" rx="16" fill="#F2F2F2" stroke="#333" stroke-width="1.6"/>
 <text x="792" y="1060" font-size="20" text-anchor="end" font-weight="normal" fill="#222"><tspan class="m" font-style="italic" font-size="21.2">N</tspan><tspan class="m" font-style="italic" font-size="15.3" dy="4.80">e</tspan><tspan dy="-4.80"> ×</tspan></text>
-<rect x="835" y="1115" width="220" height="46" rx="6" fill="#FBD9A8" stroke="#E3963E" stroke-width="1.5"/>
-<text x="945.0" y="1133.7" font-size="14" text-anchor="middle" font-weight="normal" fill="#222"><tspan>Multi-Head</tspan></text>
-<text x="945.0" y="1152.1" font-size="14" text-anchor="middle" font-weight="normal" fill="#222"><tspan>Self-Attention</tspan></text>
+<rect x="835" y="1108" width="220" height="42" rx="6" fill="#FBD9A8" stroke="#E3963E" stroke-width="1.5"/>
+<text x="945.0" y="1125.2" font-size="14" text-anchor="middle" font-weight="normal" fill="#222"><tspan>Multi-Head</tspan></text>
+<text x="945.0" y="1143.1" font-size="14" text-anchor="middle" font-weight="normal" fill="#222"><tspan>Self-Attention</tspan></text>
 <rect x="835" y="1075" width="220" height="24" rx="6" fill="#F2F6B3" stroke="#A3AE3E" stroke-width="1.5"/>
 <text x="945.0" y="1091.7" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#222"><tspan>Add &amp; Norm</tspan></text>
 <rect x="835" y="995" width="220" height="50" rx="6" fill="#BDE0F7" stroke="#4F9BD0" stroke-width="1.5"/>
@@ -202,13 +202,18 @@ text{font-family:Arial,Helvetica,sans-serif}
 <text x="945.0" y="1034.1" font-size="14" text-anchor="middle" font-weight="normal" fill="#222"><tspan>Forward</tspan></text>
 <rect x="835" y="950" width="220" height="24" rx="6" fill="#F2F6B3" stroke="#A3AE3E" stroke-width="1.5"/>
 <text x="945.0" y="966.7" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#222"><tspan>Add &amp; Norm</tspan></text>
-<path d="M945,1115 V1101" fill="none" stroke="#222" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M945,1108 V1101" fill="none" stroke="#222" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
 <path d="M945,1075 V1047" fill="none" stroke="#222" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
 <path d="M945,995 V976" fill="none" stroke="#222" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
-<circle cx="945" cy="1182" r="3" fill="#222"/>
+<circle cx="945" cy="1188" r="3" fill="#222"/>
 <circle cx="945" cy="1060" r="3" fill="#222"/>
-<path d="M945,1182 H1075 V1087 H1057" fill="none" stroke="#222" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M945,1188 H1075 V1087 H1057" fill="none" stroke="#222" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
 <path d="M945,1060 H1075 V962 H1057" fill="none" stroke="#222" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M945,1200 V1170" fill="none" stroke="#222" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="945" cy="1170" r="3" fill="#222"/>
+<path d="M945,1170 H898 Q890,1170 890,1162 V1152" fill="none" stroke="#222" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M945,1170 V1152" fill="none" stroke="#222" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M945,1170 H992 Q1000,1170 1000,1162 V1152" fill="none" stroke="#222" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
 <path d="M945,950 V922 H638 V1057 H582" fill="none" stroke="#222" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
 <text x="722" y="915" font-size="14" text-anchor="middle" font-weight="normal" fill="#222"><tspan class="m" font-style="italic" font-size="14.8">Z</tspan><tspan class="m" font-size="14.8"> ∈ ℝ</tspan><tspan class="m" font-style="italic" font-size="10.7" dy="-5.60">D</tspan><tspan class="m" font-size="10.7">×(</tspan><tspan class="m" font-style="italic" font-size="10.7">N</tspan><tspan class="m" font-size="10.7">+1)</tspan></text>
 <rect x="60" y="885" width="240" height="40" rx="6" fill="#FFD966" stroke="#E0A800" stroke-width="1.5"/>
@@ -232,16 +237,20 @@ text{font-family:Arial,Helvetica,sans-serif}
 <rect x="370" y="1030" width="210" height="55" rx="6" fill="#FBD9A8" stroke="#E3963E" stroke-width="1.5"/>
 <text x="475.0" y="1053.3" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#222"><tspan>Cross-Attention</tspan></text>
 <text x="475.0" y="1071.1" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#222"><tspan>+ Add &amp; Norm</tspan></text>
-<rect x="370" y="1120" width="210" height="45" rx="6" fill="#FBD9A8" stroke="#E3963E" stroke-width="1.5"/>
-<text x="475.0" y="1138.3" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#222"><tspan>Self-Attention</tspan></text>
-<text x="475.0" y="1156.1" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#222"><tspan>+ Add &amp; Norm</tspan></text>
-<path d="M475,1120 V1087" fill="none" stroke="#222" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="370" y="1112" width="210" height="45" rx="6" fill="#FBD9A8" stroke="#E3963E" stroke-width="1.5"/>
+<text x="475.0" y="1130.3" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#222"><tspan>Self-Attention</tspan></text>
+<text x="475.0" y="1148.1" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#222"><tspan>+ Add &amp; Norm</tspan></text>
+<path d="M475,1112 V1087" fill="none" stroke="#222" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
 <path d="M475,1030 V999" fill="none" stroke="#222" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
 <path d="M475,955 V923" fill="none" stroke="#222" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
 <rect x="370" y="1210" width="210" height="40" rx="6" fill="#FFD966" stroke="#E0A800" stroke-width="1.5"/>
 <text x="475.0" y="1225.8" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#222"><tspan>Horizon Patching</tspan></text>
 <text x="475.0" y="1243.6" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#222"><tspan>+ Query Embedding</tspan></text>
-<path d="M475,1210 V1167" fill="none" stroke="#222" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M475,1210 V1178" fill="none" stroke="#222" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="475" cy="1178" r="3" fill="#222"/>
+<path d="M475,1178 H426 Q420,1178 420,1172 V1159" fill="none" stroke="#222" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M475,1178 V1159" fill="none" stroke="#222" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M475,1178 H524 Q530,1178 530,1172 V1159" fill="none" stroke="#222" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
 <text x="485" y="1202" font-size="12.5" text-anchor="start" font-weight="normal" fill="#222"><tspan class="m" font-style="italic" font-size="13.2">Q</tspan><tspan class="m" font-size="9.5" dy="3.00">0</tspan><tspan class="m" font-size="13.2" dy="-3.00"> ∈ ℝ</tspan><tspan class="m" font-style="italic" font-size="9.5" dy="-5.00">D</tspan><tspan class="m" font-size="9.5">×</tspan><tspan class="m" font-style="italic" font-size="9.5">M</tspan></text>
 <rect x="370" y="1272" width="210" height="28" rx="2" fill="#fff" stroke="#2F6FBF" stroke-width="1.3"/>
 <polyline points="374.0,1279.5 378.3,1277.2 382.6,1276.0 386.9,1276.1 391.2,1277.7 395.5,1279.8 399.8,1282.4 404.1,1283.6 408.4,1283.9 412.7,1284.1 417.0,1284.0 421.3,1285.3 425.6,1287.0 429.9,1289.8 434.2,1292.4 438.5,1294.6 442.8,1296.0 447.1,1295.5 451.4,1294.0 455.7,1291.9 460.0,1290.6 464.3,1290.3 468.6,1290.0 472.9,1290.7 477.1,1290.1 481.4,1289.0 485.7,1286.7 490.0,1283.1 494.3,1280.6 498.6,1278.5 502.9,1277.3 507.2,1277.9 511.5,1279.4 515.8,1280.1 520.1,1280.9 524.4,1280.6 528.7,1280.3 533.0,1279.5 537.3,1280.2 541.6,1281.9 545.9,1284.7 550.2,1288.3 554.5,1291.1 558.8,1292.9 563.1,1293.4 567.4,1292.9 571.7,1292.0 576.0,1291.5" fill="none" stroke="#2F6FBF" stroke-width="1.4" stroke-linejoin="round"/>

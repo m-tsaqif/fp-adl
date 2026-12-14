@@ -72,7 +72,7 @@ def run(name: str, run_name: str, resume: bool = False) -> None:
         "architecture": registry.ADAPTERS[name][2],
         "official_code": ({"repo": third_party.REPOS[repo]["url"], "commit": third_party.REPOS[repo]["commit"],
                            "license": third_party.REPOS[repo]["license"]} if repo else
-                          "implementasi ulang dari paper (kode resmi belum dirilis)"),
+                          cfg.get("code_note", "implementasi ulang dari paper (kode resmi belum dirilis)")),
         "best_epoch": ck["epoch"], "best_val_loss": ck["val_loss"], "loss": cfg["loss"],
         "val_metrics_best": val, "parameters": pc, "training": fit, "train_minutes": (time.time() - t) / 60,
         "optimizer": cfg["optim"], "architecture_hyperparameters": cfg["arch"],

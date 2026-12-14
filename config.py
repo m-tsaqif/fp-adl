@@ -118,7 +118,7 @@ MODEL = {
 TRAIN = {
     "batch_size": 512,
     "epochs": 40,
-    "samples_per_epoch": 1_000_000, # window diambil acak tiap epoch dari ±10 juta window train
+    "samples_per_epoch": 250_000, # window diambil acak tiap epoch dari ±10 juta window train
     "val_samples": 100_000,         # subset tetap window validasi (early stopping)
     "lr": 1e-3,
     "weight_decay": 1e-2,
@@ -153,6 +153,16 @@ FORECAST = {
 
 VIZ = {
     "dpi": 150,
+}
+
+# --------------------------------------------------------------------------- benchmark bersama (paper)
+# python main.py benchmark --model <m>: semua model dievaluasi pada subset window test yang sama
+# (uji Diebold-Mariano, grafik perbandingan). None = semua window split tersebut.
+BENCHMARK = {
+    "seed": 2026,
+    "n_test_seen": 500_000,
+    "n_test_holdout": None,
+    "dm_hac_lag": None,        # None = floor(4 (n/100)^(2/9)) (Newey-West)
 }
 
 # --------------------------------------------------------------------------- model pembanding (baseline)
@@ -229,9 +239,26 @@ BASELINES = {
                  "fc_dropout": 0.3, "head_dropout": 0.0, "wavelet": "db8", "levels": 3,
                  "base_window": 8, "mode": "learned"},
     },
+    # LSTM / GRU encoder-decoder dengan exogenous (implementasi sendiri, pipelines/baselines/adapters/rnn.py).
+    # Input sama dengan model usulan: statis + ID -> state awal; encoder: target + past exogenous + waktu;
+    # decoder (non-autoregresif): GFS + waktu. Output kuantil + pinball loss seperti model usulan.
+    # Hiperparameter: konfigurasi umum seq2seq RNN untuk forecasting PV (2 layer, hidden 128, dropout 0,1),
+    # Adam 1e-3 dengan gradient clipping 1,0 (praktik standar RNN).
+    "lstm": {
+        "inputs": "all", "output": "quantile", "loss": "pinball",
+        "code_note": "implementasi sendiri (tidak ada kode resmi; arsitektur seq2seq standar)",
+        "optim": {"name": "adam", "lr": 1e-3, "lradj": "constant", "grad_clip": 1.0},
+        "arch": {"hidden_size": 128, "num_layers": 2, "dropout": 0.1, "series_emb_dim": 16},
+    },
+    "gru": {
+        "inputs": "all", "output": "quantile", "loss": "pinball",
+        "code_note": "implementasi sendiri (tidak ada kode resmi; arsitektur seq2seq standar)",
+        "optim": {"name": "adam", "lr": 1e-3, "lradj": "constant", "grad_clip": 1.0},
+        "arch": {"hidden_size": 128, "num_layers": 2, "dropout": 0.1, "series_emb_dim": 16},
+    },
 }
 
-SECTIONS = ("DATA", "WINDOW", "PREPROCESS", "MODEL", "TRAIN", "CALIBRATION", "FORECAST", "VIZ",
+SECTIONS = ("DATA", "WINDOW", "PREPROCESS", "MODEL", "TRAIN", "CALIBRATION", "FORECAST", "VIZ", "BENCHMARK",
             "BASELINE_TRAIN", "BASELINES")
 
 

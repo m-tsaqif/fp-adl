@@ -16,6 +16,10 @@ Model pembanding (dijalankan satu per satu; run default = nama model):
     python main.py visualize --model patchtst
     python main.py compare                 # tabel perbandingan semua run yang sudah dievaluasi
     python main.py bn-recal --model timemosaic   # run tambahan <run>_bnrecal: statistik BatchNorm diestimasi ulang
+    python main.py eda                     # EDA dataset untuk paper (outputs/eda/)
+    python main.py benchmark --model gru   # evaluasi pada subset window test bersama (per model)
+    python main.py significance            # uji Diebold-Mariano dari hasil benchmark
+    python main.py paper-figures           # grafik perbandingan model, ablasi, analisis batas patch
 
 Opsi umum: --run-name NAMA, --set SECTION.key=value (boleh berulang), --overwrite
 """
@@ -28,7 +32,7 @@ import warnings
 import config as C
 from pipelines.common.utils import apply_overrides
 
-BASELINE_NAMES = ("patchtst", "timexer", "timemosaic", "entrope", "tft", "wavelet")
+BASELINE_NAMES = ("patchtst", "timexer", "timemosaic", "entrope", "tft", "wavelet", "lstm", "gru")
 
 warnings.filterwarnings("ignore", message=".*'generic' unit.*")
 
@@ -57,7 +61,7 @@ def main(argv=None) -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("command", choices=["preprocess", "train", "evaluate", "visualize", "all",
                                         "forecast", "selftest", "status", "baselines-setup", "compare",
-                                        "bn-recal"])
+                                        "bn-recal", "benchmark", "significance", "eda", "paper-figures"])
     ap.add_argument("--model", choices=("adaptive",) + BASELINE_NAMES, default="adaptive",
                     help="model yang dilatih: adaptive (usulan, default) atau model pembanding")
     ap.add_argument("--run-name", default=None,
@@ -92,6 +96,22 @@ def main(argv=None) -> None:
     if cmd == "compare":
         from pipelines.forecasting.compare import run as compare
         compare()
+        return
+    if cmd == "benchmark":
+        from pipelines.forecasting.benchmark import run as benchmark
+        benchmark(C.RUN_NAME)
+        return
+    if cmd == "significance":
+        from pipelines.forecasting.significance import run as significance
+        significance()
+        return
+    if cmd == "eda":
+        from pipelines.visualization.eda import run as eda
+        eda()
+        return
+    if cmd == "paper-figures":
+        from pipelines.visualization.compare_plots import run as paper_figures
+        paper_figures()
         return
     if cmd == "bn-recal":
         from pipelines.baselines.bn_recal import run as bn_recal

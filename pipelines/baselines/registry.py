@@ -23,10 +23,14 @@ ADAPTERS = {
             "Temporal Fusion Transformer (Lim et al., 2021), blok resmi Time-Series-Library, input sesuai paper"),
     "wavelet": ("pipelines.baselines.adapters.wavelet", "WaveletEnergyAdapter",
                 "Wavelet-Energy-Driven dynamic patching (Alsree et al., 2026), implementasi ulang dari paper"),
+    "lstm": ("pipelines.baselines.adapters.rnn", "LSTMAdapter",
+             "LSTM encoder-decoder (Hochreiter & Schmidhuber, 1997) dengan exogenous, output kuantil"),
+    "gru": ("pipelines.baselines.adapters.rnn", "GRUAdapter",
+            "GRU encoder-decoder (Cho et al., 2014) dengan exogenous, output kuantil"),
 }
 NAMES = tuple(ADAPTERS)
 SHORT = {"patchtst": "PatchTST", "timexer": "TimeXer", "timemosaic": "TimeMosaic", "entrope": "EntroPE",
-         "tft": "TFT", "wavelet": "Wavelet-Energy"}
+         "tft": "TFT", "wavelet": "Wavelet-Energy", "lstm": "LSTM", "gru": "GRU"}
 
 
 def construct(name: str, kwargs: dict):

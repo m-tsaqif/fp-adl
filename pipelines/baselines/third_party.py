@@ -33,7 +33,8 @@ REPOS = {
 
 # model pembanding -> repo kode resmi yang dipakai (None = implementasi di project ini)
 MODEL_REPO = {"patchtst": "PatchTST", "timexer": "TimeXer", "timemosaic": "TimeMosaic",
-              "entrope": "EntroPE", "tft": "TimeXer", "wavelet": None}
+              "entrope": "EntroPE", "tft": "TimeXer", "wavelet": None,
+              "lstm": None, "gru": None}
 
 _GENERIC = ("layers", "models", "utils", "exp", "data_provider")
 

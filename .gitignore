@@ -9,3 +9,7 @@ models/
 third_party/
 get-datasets/cache/
 get-datasets/logs/
+
+paper/
+template-ieee-access/
+kajian-arsitektur/
